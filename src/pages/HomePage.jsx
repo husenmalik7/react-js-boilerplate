@@ -11,6 +11,12 @@ function HomePage() {
           About
         </button>
       </Link>
+
+      <Link to="/create-read">
+        <button type="button" className="bg-blue-300 p-2 rounded-full cursor-pointer">
+          Create Read
+        </button>
+      </Link>
     </>
   );
 }
